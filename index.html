@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodePulse | Yazılım & Yapay Zeka</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-bolt"></i> Code<span>Pulse</span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#hero">Ana Sayfa</a>
+                <a href="#about">Hakkımda</a>
+                <a href="#services">Hizmetler</a>
+                <a href="#projects">Projeler</a>
+                <a href="#skills">Yetenekler</a>
+                <a href="#ai">Yapay Zeka</a>
+                <a href="#contact">İletişim</a>
+            </div>
+            <div class="nav-right">
+                <a href="https://instagram.com/codepulse_ai" target="_blank" class="nav-ig">
+                    <i class="fab fa-instagram"></i> @codepulse_ai
+                </a>
+                <button class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-header">
+            <a href="#" class="logo"><i class="fas fa-bolt"></i> Code<span>Pulse</span></a>
+            <button class="close-menu" id="close-menu"><i class="fas fa-times"></i></button>
+        </div>
+        <a href="#hero" onclick="closeMobileMenu()">Ana Sayfa</a>
+        <a href="#about" onclick="closeMobileMenu()">Hakkımda</a>
+        <a href="#services" onclick="closeMobileMenu()">Hizmetler</a>
+        <a href="#projects" onclick="closeMobileMenu()">Projeler</a>
+        <a href="#skills" onclick="closeMobileMenu()">Yetenekler</a>
+        <a href="#ai" onclick="closeMobileMenu()">Yapay Zeka</a>
+        <a href="#contact" onclick="closeMobileMenu()">İletişim</a>
+        <a href="https://instagram.com/codepulse_ai" target="_blank"><i class="fab fa-instagram"></i> @codepulse_ai</a>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="grid-lines"></div>
+            <div class="glow-orb orb1"></div>
+            <div class="glow-orb orb2"></div>
+            <div class="glow-orb orb3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-circle"></i> Bilişim Öğrencisi & Yazılımcı
+            </div>
+            <h1 class="hero-title">
+                Merhaba, Ben <span class="gradient-text">CodePulse</span>
+            </h1>
+            <p class="hero-desc">
+                Yapay zeka destekli yazılım çözümleri üreten, modern web teknolojileriyle
+                geleceği inşa eden bir bilişim öğrencisiyim. Kod yazıyorum, projeler geliştiriyorum
+                ve teknolojinin gücünü kullanarak fark yaratıyorum.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> Projelerimi Gör
+                </a>
+                <a href="https://instagram.com/codepulse_ai" target="_blank" class="btn btn-glass">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num" data-target="15">0</span>+
+                    <span class="stat-label">Proje</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num" data-target="500">0</span>+
+                    <span class="stat-label">Takipçi</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num" data-target="3">0</span>+
+                    <span class="stat-label">Yıl Deneyim</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num" data-target="50">0</span>+
+                    <span class="stat-label">Video İçerik</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Aşağı Kaydır</span>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-user"></i> Hakkımda</span>
+                <h2 class="section-title">Yazılım Tutkum & <span class="gradient-text">Hikayem</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-intro">
+                        Ben bir <strong>bilişim öğrencisiyim</strong> ve yazılım dünyasında kendimi
+                        sürekli geliştiren, yenilikçi projeler üreten biriyim. Teknolojiye olan
+                        tutkum beni her gün yeni şeyler öğrenmeye itiyor.
+                    </p>
+                    <p>
+                        <strong>Yapay zeka</strong> araçlarını aktif olarak kullanarak yazılım
+                        geliştirme sürecimi hızlandırıyor, daha akıllı ve verimli çözümler
+                        üretiyorum. React, JavaScript, Python ve daha birçok teknoloji ile
+                        projeler geliştiriyorum.
+                    </p>
+                    <p>
+                        <strong>Instagram</strong> hesabımda (@codepulse_ai) düzenli olarak
+                        yazılım içerikleri, ipuçları, tutorial'lar ve yapay zeka ile ilgili
+                        paylaşımlar yapıyorum. Amacım, yazılım öğrenmek isteyen insanlara
+                        yol göstermek ve teknoloji dünyasını daha erişilebilir hale getirmek.
+                    </p>
+                    <p>
+                        Her gün yeni bir şey öğreniyorum, her projede kendimi daha da
+                        geliştiriyorum. <strong>Geleceği kodluyorum, siz de katılın!</strong>
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <strong>Eğitim</strong>
+                                <span>Bilişim Teknolojileri Öğrencisi</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Konum</strong>
+                                <span>Türkiye</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-bolt"></i>
+                            <div>
+                                <strong>Uzmanlık</strong>
+                                <span>Web Geliştirme & Yapay Zeka</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <strong> İlgi Alanları</strong>
+                                <span>AI, Web Dev, Mobil Uygulamalar</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="code-window">
+                        <div class="code-header">
+                            <div class="dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="code-title">codepulse.js</span>
+                        </div>
+                        <pre class="code-body"><code><span class="kw">const</span> <span class="var">codePulse</span> = {
+  <span class="prop">name</span>: <span class="str">"CodePulse"</span>,
+  <span class="prop">role</span>: <span class="str">"Bilişim Öğrencisi"</span>,
+  <span class="prop">passion</span>: <span class="str">"Yazılım & Yapay Zeka"</span>,
+  <span class="prop">skills</span>: [
+    <span class="str">"JavaScript"</span>, <span class="str">"Python"</span>,
+    <span class="str">"React"</span>, <span class="str">"HTML/CSS"</span>,
+    <span class="str">"Yapay Zeka Araçları"</span>
+  ],
+  <span class="prop">mission</span>: <span class="str">"Teknolojiyi herkese ulaştırmak"</span>,
+  <span class="prop">social</span>: <span class="str">"@codepulse_ai"</span>,
+  <span class="fn">code</span>: () => <span class="str">"Her gün yeni bir satır kod!"</span>
+};
+
+<span class="comment">// Geleceği kodluyoruz 🚀</span>
+<span class="var">codePulse</span>.<span class="fn">code</span>();</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section-dark" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-cogs"></i> Hizmetler</span>
+                <h2 class="section-title">Neler <span class="gradient-text">Yapabilirim?</span></h2>
+                <p class="section-desc">Yazılım ve teknoloji alanında geniş bir yelpazede hizmet sunuyorum.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3>Web Geliştirme</h3>
+                    <p>Modern, responsive ve hızlı web siteleri geliştiriyorum. HTML, CSS, JavaScript, React ve daha birçok teknoloji ile projelerinizi hayata geçiriyorum.</p>
+                    <div class="service-tags">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-robot"></i></div>
+                    <h3>Yapay Zeka Entegrasyonu</h3>
+                    <p>Projelerinize yapay zeka gücünü katıyorum. ChatGPT API, OpenAI, Gemini ve diğer AI araçlarını kullanarak akıllı çözümler üretiyorum.</p>
+                    <div class="service-tags">
+                        <span>ChatGPT</span><span>OpenAI</span><span>Gemini</span><span>AI API</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Mobil Uygulama</h3>
+                    <p>React Native ve modern frameworkler ile hem Android hem iOS için uygulamalar geliştiriyorum.</p>
+                    <div class="service-tags">
+                        <span>React Native</span><span>Flutter</span><span>Expo</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-palette"></i></div>
+                    <h3>UI/UX Tasarım</h3>
+                    <p>Kullanıcı dostu, modern ve estetik arayüz tasarımları oluşturuyorum. Figma ve modern tasarım trendlerini takip ediyorum.</p>
+                    <div class="service-tags">
+                        <span>Figma</span><span>UI Design</span><span>UX Research</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-gamepad"></i></div>
+                    <h3>Oyun Geliştirme</h3>
+                    <p>Three.js, Unity ve diğer motorlar ile interaktif 3D oyunlar ve simülasyonlar geliştiriyorum.</p>
+                    <div class="service-tags">
+                        <span>Three.js</span><span>Unity</span><span>WebGL</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-video"></i></div>
+                    <h3>İçerik Üretimi</h3>
+                    <p>Instagram ve sosyal medya için yazılım, teknoloji ve yapay zeka içerikleri üretiyorum. Eğitim videoları ve tutorial'lar hazırlıyorum.</p>
+                    <div class="service-tags">
+                        <span>Instagram</span><span>Video</span><span>Tutorial</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-folder-open"></i> Projeler</span>
+                <h2 class="section-title">Örnek <span class="gradient-text">Projelerim</span></h2>
+                <p class="section-desc">Geliştirdiğim projelerden bazıları. Her biri farklı bir teknoloji ve problem çözüyor.</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="E-Ticaret">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm">Detaylar</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                        <h3>Kolay Alışveriş</h3>
+                        <p>Modern tasarım, dark mode, sepet sistemi, favoriler, ürün filtreleme ve arama özellikli e-ticaret sitesi.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=400&fit=crop" alt="Survival Game">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm">Detaylar</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>Three.js</span><span>JavaScript</span><span>WebGL</span>
+                        </div>
+                        <h3>Last Hope - Hayatta Kalma Oyunu</h3>
+                        <p>3D hayatta kalma oyunu. Düşmanlar, silahlar, hava durumu sistemi, araçlar ve envanter ile tam bir oyun deneyimi.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop" alt="Berber Sitesi">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm">Detaylar</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                        <h3>Ultra Premium Berber</h3>
+                        <p>Premium berber salonu web sitesi. Glassmorphism tasarım, randevu sistemi, hizmetler ve galeri.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1549655220-1a8b9238f174?w=600&h=400&fit=crop" alt="Kişisel Site">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm">Detaylar</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                        <h3>Portfolio Sitesi</h3>
+                        <p>Kişisel portfolio web sitesi. Animasyonlar, scroll efektleri ve modern tasarım ile profesyonel görünüm.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1563207153-f403bf289096?w=600&h=400&fit=crop" alt="AI Chat">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm">Detaylar</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>Python</span><span>OpenAI</span><span>Flask</span>
+                        </div>
+                        <h3>AI Chat Asistanı</h3>
+                        <p>ChatGPT entegrasyonlu yapay zeka sohbet asistanı. Doğal dil işleme ve akıllı yanıtlar.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&fit=crop" alt="Araç Yarışı">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm">Detaylar</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>Three.js</span><span>JavaScript</span><span>3D</span>
+                        </div>
+                        <h3>Araba Yarış Oyunu</h3>
+                        <p>3D araba yarış oyunu. Fizik motoru, yol sistemi ve gerçekçi sürüş deneyimi.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="projects-cta">
+                <p>Daha fazla proje için Instagram hesabımı takip edin!</p>
+                <a href="https://instagram.com/codepulse_ai" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-instagram"></i> @codepulse_ai
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-dark" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-laptop-code"></i> Yetenekler</span>
+                <h2 class="section-title">Teknoloji <span class="gradient-text">Yığınım</span></h2>
+                <p class="section-desc">Kullandığım ve hakim olduğum teknolojiler.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                    <h4>HTML5</h4>
+                    <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                    <h4>CSS3</h4>
+                    <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-js"></i></div>
+                    <h4>JavaScript</h4>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-react"></i></div>
+                    <h4>React</h4>
+                    <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-python"></i></div>
+                    <h4>Python</h4>
+                    <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                    <h4>Node.js</h4>
+                    <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h4>MongoDB</h4>
+                    <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                    <h4>Git</h4>
+                    <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                    <h4>Yapay Zeka</h4>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h4>Figma</h4>
+                    <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-server"></i></div>
+                    <h4>REST API</h4>
+                    <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-cube"></i></div>
+                    <h4>Three.js</h4>
+                    <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI SECTION -->
+    <section class="section" id="ai">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-brain"></i> Yapay Zeka</span>
+                <h2 class="section-title">Yapay Zeka ile <span class="gradient-text">Geleceği İnşa Ediyorum</span></h2>
+            </div>
+            <div class="ai-content">
+                <div class="ai-text">
+                    <p class="ai-lead">
+                        Yapay zeka çağında yaşıyoruz ve ben bu gücün farkındayım.
+                        Geliştirdiğim her projede yapay zeka araçlarını stratejik
+                        olarak kullanıyorum.
+                    </p>
+                    <div class="ai-features">
+                        <div class="ai-feature">
+                            <div class="ai-feature-icon"><i class="fas fa-comments"></i></div>
+                            <div>
+                                <h4>ChatGPT & OpenAI</h4>
+                                <p>Kod yazma, hata ayıklama, dokümantasyon oluşturma ve proje tasarımında ChatGPT'yi aktif kullanıyorum.</p>
+                            </div>
+                        </div>
+                        <div class="ai-feature">
+                            <div class="ai-feature-icon"><i class="fas fa-image"></i></div>
+                            <div>
+                                <h4>Görsel Üretimi</h4>
+                                <p>Midjourney, DALL-E ve Stable Diffusion ile proje görselleri, logo tasarımları ve UI mockup'ları oluşturuyorum.</p>
+                            </div>
+                        </div>
+                        <div class="ai-feature">
+                            <div class="ai-feature-icon"><i class="fas fa-microphone"></i></div>
+                            <div>
+                                <h4>Ses & Video</h4>
+                                <p>AI ile seslendirme, video düzenleme ve içerik üretimi yapıyorum. Sosyal medya içeriklerimi AI ile optimize ediyorum.</p>
+                            </div>
+                        </div>
+                        <div class="ai-feature">
+                            <div class="ai-feature-icon"><i class="fas fa-brain"></i></div>
+                            <div>
+                                <h4>Makine Öğrenmesi</h4>
+                                <p>Python ile temel ML modelleri geliştiriyor, veri analizi ve tahminleme projeleri yapıyorum.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-visual">
+                    <div class="ai-orbit">
+                        <div class="orbit-center"><i class="fas fa-brain"></i></div>
+                        <div class="orbit-item" style="--i:0"><i class="fab fa-python"></i></div>
+                        <div class="orbit-item" style="--i:1"><i class="fab fa-js"></i></div>
+                        <div class="orbit-item" style="--i:2"><i class="fas fa-robot"></i></div>
+                        <div class="orbit-item" style="--i:3"><i class="fab fa-react"></i></div>
+                        <div class="orbit-item" style="--i:4"><i class="fas fa-database"></i></div>
+                        <div class="orbit-item" style="--i:5"><i class="fas fa-cloud"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INSTAGRAM SECTION -->
+    <section class="section section-dark" id="instagram">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fab fa-instagram"></i> Sosyal Medya</span>
+                <h2 class="section-title">Instagram'da <span class="gradient-text">Beni Takip Et</span></h2>
+                <p class="section-desc">Her gün yazılım, teknoloji ve yapay zeka içerikleri paylaşıyorum.</p>
+            </div>
+            <div class="ig-content">
+                <div class="ig-card">
+                    <div class="ig-avatar">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>@codepulse_ai</h3>
+                    <p class="ig-bio">Yazılım & Yapay Zeka | Bilişim Öğrencisi | Her gün yeni içerik</p>
+                    <div class="ig-stats-row">
+                        <div><strong>500+</strong><span>Takipçi</span></div>
+                        <div><strong>50+</strong><span>Gönderi</span></div>
+                        <div><strong>15+</strong><span>Proje</span></div>
+                    </div>
+                    <a href="https://instagram.com/codepulse_ai" target="_blank" class="btn btn-primary btn-lg">
+                        <i class="fab fa-instagram"></i> Takip Et
+                    </a>
+                </div>
+                <div class="ig-content-types">
+                    <div class="ig-type">
+                        <i class="fas fa-code"></i>
+                        <h4>Kodlama İpuçları</h4>
+                        <p>Her gün paylaşım yapılan kodlama tüyoları, kısa bilgiler ve faydalı trick'ler.</p>
+                    </div>
+                    <div class="ig-type">
+                        <i class="fas fa-robot"></i>
+                        <h4>Yapay Zeka</h4>
+                        <p>AI araçlarının kullanımı, yeni çıkan modeller ve pratik uygulama örnekleri.</p>
+                    </div>
+                    <div class="ig-type">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4>Eğitim Serisi</h4>
+                        <p>Sıfırdan yazılım öğrenme rehberleri, adım adım tutorial'lar ve proje geliştirme süreçleri.</p>
+                    </div>
+                    <div class="ig-type">
+                        <i class="fas fa-rocket"></i>
+                        <h4>Proje Tanıtımları</h4>
+                        <p>Geliştirdiğim projelerin tanıtımları, demo videoları ve teknik detayları.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="section" id="timeline">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-road"></i> Yolculuğum</span>
+                <h2 class="section-title">Yazılım <span class="gradient-text">Yolculuğum</span></h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2021</span>
+                        <h4>Yazılıma İlk Adım</h4>
+                        <p>HTML ve CSS ile ilk web sitemi kodladım. Kodlamanın büyüsüne kapıldım.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022</span>
+                        <h4>JavaScript & React</h4>
+                        <p>JavaScript öğrenerek interaktif web siteleri geliştirmeye başladım. React ile tanıştım.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023</span>
+                        <h4>Bilişim Eğitimi</h4>
+                        <p>Bilişim Teknolojileri bölümünde okumaya başladım. Python ve veri bilimi ile tanıştım.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024</span>
+                        <h4>Yapay Zeka Devri</h4>
+                        <p>ChatGPT ve AI araçlarını aktif kullanmaya başladım. Yapay zeka destekli projeler geliştirdim.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot active"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2025 - Günümüz</span>
+                        <h4>CodePulse Kuruluşu</h4>
+                        <p>@codepulse_ai Instagram hesabını kurdum. İçerik üretimi ve proje geliştirme ile全hız devam ediyorum.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS / SLOGANS -->
+    <section class="section section-dark" id="slogans">
+        <div class="container">
+            <div class="slogans-grid">
+                <div class="slogan-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Kod, hayal gücünüzü gerçeğe dönüştüren en güçlü araçtır."</p>
+                </div>
+                <div class="slogan-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Yapay zeka insanlığın yerini almaz, insanlığın gücünü katlar."</p>
+                </div>
+                <div class="slogan-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Her başarılı proje, bir satır kodla başlar."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-envelope"></i> İletişim</span>
+                <h2 class="section-title">Benimle <span class="gradient-text">İletişime Geç</span></h2>
+                <p class="section-desc">Projeniz mi var? Birlikte çalışalım! Aşağıdaki kanallardan bana ulaşabilirsiniz.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-cards">
+                    <a href="https://instagram.com/codepulse_ai" target="_blank" class="contact-card">
+                        <i class="fab fa-instagram"></i>
+                        <h4>Instagram</h4>
+                        <p>@codepulse_ai</p>
+                        <span class="contact-arrow"><i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    <a href="mailto:codepulse@example.com" class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h4>E-posta</h4>
+                        <p>codepulse@example.com</p>
+                        <span class="contact-arrow"><i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    <a href="https://github.com/beratyldz2103" target="_blank" class="contact-card">
+                        <i class="fab fa-github"></i>
+                        <h4>GitHub</h4>
+                        <p>beratyldz2103</p>
+                        <span class="contact-arrow"><i class="fas fa-arrow-right"></i></span>
+                    </a>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Adın Soyadın" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="E-posta Adresin" required>
+                        </div>
+                        <div class="form-group">
+                            <select>
+                                <option value="">Ne hakkında?</option>
+                                <option>Web Sitesi Talebi</option>
+                                <option>Yapay Zeka Projesi</option>
+                                <option>İçerik İşbirliği</option>
+                                <option>Diğer</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" placeholder="Mesajın..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Gönder
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Projelerinizi Hayata Geçirelim</h2>
+                <p>Yapay zeka destekli, modern ve profesyonel çözümler için benimle iletişime geçin.</p>
+                <div class="cta-buttons">
+                    <a href="https://instagram.com/codepulse_ai" target="_blank" class="btn btn-primary btn-lg">
+                        <i class="fab fa-instagram"></i> Instagram'dan Yaz
+                    </a>
+                    <a href="#contact" class="btn btn-glass btn-lg">
+                        <i class="fas fa-envelope"></i> İletişim Formu
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo"><i class="fas fa-bolt"></i> Code<span>Pulse</span></a>
+                    <p>Yazılım ve yapay zeka ile geleceği inşa eden bir bilişim öğrencisi.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/codepulse_ai" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://github.com/beratyldz2103" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Hızlı Linkler</h4>
+                    <a href="#about">Hakkımda</a>
+                    <a href="#services">Hizmetler</a>
+                    <a href="#projects">Projeler</a>
+                    <a href="#skills">Yetenekler</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Hizmetler</h4>
+                    <a href="#services">Web Geliştirme</a>
+                    <a href="#services">Yapay Zeka</a>
+                    <a href="#services">Mobil Uygulama</a>
+                    <a href="#services">İçerik Üretimi</a>
+                </div>
+                <div class="footer-col">
+                    <h4>İletişim</h4>
+                    <a href="https://instagram.com/codepulse_ai" target="_blank"><i class="fab fa-instagram"></i> @codepulse_ai</a>
+                    <a href="https://github.com/beratyldz2103" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="mailto:codepulse@example.com"><i class="fas fa-envelope"></i> E-posta</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CodePulse. Tüm hakları saklıdır. <i class="fas fa-heart" style="color:#e94560;"></i> ile yapıldı.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
